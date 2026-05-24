@@ -1,0 +1,14 @@
+{
+  "name": "music-sort",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "music-sort": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "music-metadata": "^10.5.0"
+  }
+}
